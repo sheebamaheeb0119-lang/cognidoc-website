@@ -1,23 +1,51 @@
-<!DOCTYPE html><html lang="en">
+<!doctype html>
+<html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>CogniDoc AI</title>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f7f9fc"><title>CogniDoc AI — Study smarter</title>
 <style>
-html, body {
-margin: 0;
-width: 100%;
-height: 100%;
-overflow: hidden;
-}
-iframe {
-width: 100%;
-height: 100%;
-border: 0;
-}
-</style>
-</head>
-<body>
-<iframe src="https://cogni-doc-ai.streamlit.app/?embed=true" title="CogniDoc AI"></iframe>
-</body>
-</html>
+:root{--ink:#17253a;--muted:#718096;--blue:#557ba8;--blue2:#e8f0fa;--paper:#f7f9fc;--white:#fff;--line:#e5ebf2;--shadow:0 14px 38px rgba(35,58,86,.08);--radius:20px}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.55 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+button,input,select,textarea{font:inherit}button{cursor:pointer}.shell{max-width:1160px;margin:auto;padding:24px 28px 60px}
+header{display:flex;align-items:center;justify-content:space-between;padding:12px 0 34px}.brand{display:flex;gap:12px;align-items:center;font-weight:750;font-size:19px;letter-spacing:-.4px}.logo{width:42px;height:42px;border-radius:14px;background:linear-gradient(140deg,#6e91ba,#a9bfd8);display:grid;place-items:center;color:white;font-weight:800;box-shadow:0 7px 18px #8ca9c655}.status{font-size:12px;color:var(--muted);background:#fff;border:1px solid var(--line);padding:8px 12px;border-radius:99px}
+.hero{padding:32px 0 26px;animation:rise .65s both}.eyebrow{font-size:12px;text-transform:uppercase;letter-spacing:1.6px;color:var(--blue);font-weight:750}.hero h1{font-size:clamp(32px,5vw,48px);letter-spacing:-1.8px;line-height:1.1;margin:10px 0}.hero p{color:var(--muted);font-size:16px;margin:0;max-width:590px}
+.layout{display:grid;grid-template-columns:250px 1fr;gap:22px;align-items:start}.sidebar,.panel,.card{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}.sidebar{padding:12px;position:sticky;top:18px}.nav{width:100%;border:0;background:transparent;text-align:left;padding:13px 14px;border-radius:13px;color:#617187;margin:3px 0;transition:background .2s,transform .2s,color .2s}.nav:hover{background:#f3f6fa;transform:translateX(3px)}.nav.active{background:var(--blue2);color:#345b86;font-weight:700}.nav span{display:inline-block;width:28px}.main{min-width:0}.panel{padding:26px;min-height:450px;animation:rise .45s both}.panel h2{font-size:23px;letter-spacing:-.5px;margin:0 0 5px}.sub{color:var(--muted);margin:0 0 23px}.field{margin:17px 0}.field label{display:block;font-size:13px;font-weight:700;margin-bottom:8px}.field input,.field select,.field textarea{width:100%;border:1px solid #dce4ed;background:#fbfcfe;padding:12px 13px;border-radius:12px;color:var(--ink);outline:none;transition:border .2s,box-shadow .2s}.field input:focus,.field select:focus,.field textarea:focus{border-color:#8ba9ca;box-shadow:0 0 0 3px #dce9f7}.drop{border:1.5px dashed #b9c9db;background:#f9fbfe;border-radius:16px;padding:24px;text-align:center;transition:background .2s,border .2s}.drop:hover{background:#f0f5fb;border-color:#7898bd}.drop input{max-width:100%;margin-top:10px}.primary{border:0;border-radius:12px;padding:12px 19px;background:var(--blue);color:white;font-weight:700;box-shadow:0 7px 16px #557ba833;transition:transform .2s,box-shadow .2s,background .2s}.primary:hover{background:#456b98;transform:translateY(-2px);box-shadow:0 10px 22px #557ba844}.primary:active{transform:translateY(0)}.secondary{border:1px solid var(--line);border-radius:11px;padding:9px 13px;background:white;color:var(--ink)}.hint{font-size:12px;color:var(--muted);margin-top:8px}.result{margin-top:22px;padding:20px;border:1px solid var(--line);border-radius:15px;background:#fcfdff;animation:rise .35s both}.result h3{margin:0 0 12px}.answer{white-space:pre-wrap;line-height:1.75}.source{font-size:12px;color:var(--muted);margin-top:14px}.quizitem{padding:17px 0;border-bottom:1px solid var(--line)}.quizitem p{font-weight:700;margin:0 0 10px}.option{display:block;padding:8px 10px;border-radius:9px;color:#53647a}.option:hover{background:#f3f6fa}.option input{margin-right:9px}.correct{color:#23764d;font-weight:700}.wrong{color:#b34c4c;font-weight:700}.pagegrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px}.pagecard{border:1px solid var(--line);border-radius:13px;padding:12px;overflow:hidden}.pagecard img{width:100%;border-radius:8px}.pagecard pre{white-space:pre-wrap;max-height:130px;overflow:auto;font:12px/1.5 inherit;color:#65748a}.spinner{width:16px;height:16px;border:2px solid #ffffff70;border-top-color:white;border-radius:50%;display:inline-block;vertical-align:middle;margin-right:8px;animation:spin .7s linear infinite}.empty{padding:34px;text-align:center;color:var(--muted)}.error{color:#a83e45;background:#fff4f4;border:1px solid #f1d4d5;padding:12px;border-radius:12px;margin-top:14px}.footer{text-align:center;color:#9aa6b5;font-size:12px;padding:26px 0 0}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}@keyframes spin{to{transform:rotate(360deg)}}
+@media(max-width:760px){.shell{padding:14px}.layout{grid-template-columns:1fr}.sidebar{position:static;display:flex;overflow:auto;gap:4px}.nav{white-space:nowrap;width:auto;margin:0;padding:10px}.panel{padding:18px;min-height:400px}.hero{padding-top:16px}header{padding-bottom:18px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+</style></head>
+<body><div class="shell">
+<header><div class="brand"><div class="logo">C</div>CogniDoc AI</div><div class="status" id="status">● Connecting</div></header>
+<section class="hero"><div class="eyebrow">Your focused study space</div><h1>Study smarter.<br>Understand faster.</h1><p>Turn your class notes into clear answers, practice quizzes and easy-to-browse study material.</p></section>
+<div class="layout"><aside class="sidebar">
+<button class="nav active" data-tab="home"><span>⌂</span>Overview</button>
+<button class="nav" data-tab="quiz"><span>✧</span>Quiz generator</button>
+<button class="nav" data-tab="answer"><span>▤</span>Exam answers</button>
+<button class="nav" data-tab="pages"><span>▧</span>Browse pages</button>
+</aside><main class="main"><section class="panel" id="panel"></section></main></div>
+<div class="footer">CogniDoc AI · Your notes, made easier to learn.</div></div>
+<script>
+const API_BASE="https://cognidoc-api.onrender.com";
+let docs=[],quizItems=[],lastAnswer="";
+const panel=document.getElementById("panel"),statusEl=document.getElementById("status");
+function escapeHtml(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+function setStatus(s,ok=true){statusEl.textContent=(ok?"● ":"○ ")+s;statusEl.style.color=ok?"#6c8c7c":"#a65d62"}
+async function checkApi(){try{const r=await fetch(API_BASE+"/health");if(!r.ok)throw 0;setStatus("AI service ready")}catch{setStatus("Connect AI service",false)}}
+function nav(tab){document.querySelectorAll(".nav").forEach(b=>b.classList.toggle("active",b.dataset.tab===tab));({home:home,quiz:quiz,answer:answer,pages:pages}[tab])()}
+function home(){panel.innerHTML=`<h2>Welcome to your study space</h2><p class="sub">Start by adding your PDF notes. You can use them to create a quiz, prepare an exam answer or browse the pages.</p><div class="drop"><div style="font-size:26px">↥</div><b>Upload your PDF notes</b><div class="hint">You can select more than one PDF file.</div><input id="homeFiles" type="file" accept="application/pdf" multiple></div><div id="fileInfo" class="hint">${docs.length?docs.length+" PDF file(s) ready": "No files selected yet."}</div><div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:22px"><button class="primary" onclick="nav('quiz')">Create a quiz</button><button class="secondary" onclick="nav('answer')">Generate an answer</button></div>`;document.getElementById("homeFiles").onchange=e=>{docs=[...e.target.files];document.getElementById("fileInfo").textContent=docs.length+" PDF file(s) selected: "+docs.map(f=>f.name).join(", ")}}
+function fileInput(){return '<div class="field"><label>PDF notes</label><input id="files" type="file" accept="application/pdf" multiple><div class="hint">'+(docs.length?docs.length+" file(s) already selected":"Select one or more PDF files")+'</div></div>'}
+function getFiles(){const el=document.getElementById("files");if(el?.files?.length)docs=[...el.files];return docs}
+function quiz(){panel.innerHTML='<h2>Quiz generator</h2><p class="sub">Create 8 multiple-choice questions from a selected range of pages.</p>'+fileInput()+'<div class="field"><label>Start page</label><input id="start" type="number" min="1" value="1"></div><div class="field"><label>End page</label><input id="end" type="number" min="1" value="5"></div><button class="primary" id="makeQuiz">Generate quiz</button><div id="out"></div>';document.getElementById("makeQuiz").onclick=makeQuiz}
+async function makeQuiz(){const fs=getFiles();if(!fs.length)return showError("out","Please select a PDF first.");const fd=new FormData();fd.append("file",fs[0]);fd.append("start_page",document.getElementById("start").value);fd.append("end_page",document.getElementById("end").value);busy("makeQuiz","Generating your questions…");try{const d=await api("/quiz",{method:"POST",body:fd});quizItems=d.items||[];renderQuiz(d.label)}catch(e){showError("out",e.message)}finally{ready("makeQuiz","Generate quiz")}}
+function renderQuiz(label){document.getElementById("out").innerHTML='<div class="result"><h3>Your practice quiz</h3><div class="hint">'+escapeHtml(label)+'</div>'+quizItems.map((q,i)=>'<div class="quizitem"><p>'+(i+1)+'. '+escapeHtml(q.question)+'</p>'+q.options.map((o,j)=>'<label class="option"><input type="radio" name="q'+i+'" value="'+String.fromCharCode(65+j)+'">'+escapeHtml(o)+'</label>').join('')+'<div class="hint" id="ex'+i+'"></div></div>').join('')+'<button class="primary" style="margin-top:18px" onclick="grade()">Check answers</button><div id="score"></div></div>'}
+function grade(){let score=0;quizItems.forEach((q,i)=>{const chosen=document.querySelector('input[name="q'+i+'"]:checked')?.value;const ok=chosen===q.answer;if(ok)score++;document.getElementById("ex"+i).innerHTML='<span class="'+(ok?"correct":"wrong")+'">'+(ok?"Correct":"Correct answer: "+escapeHtml(q.answer))+'</span> · '+escapeHtml(q.explanation||"")});document.getElementById("score").innerHTML='<h3 style="margin-top:18px">Your score: '+score+' / '+quizItems.length+'</h3>'}
+function answer(){panel.innerHTML='<h2>Exam-ready answers</h2><p class="sub">Ask a question from your notes and choose the mark allocation.</p>'+fileInput()+'<div class="field"><label>Topic or question</label><textarea id="topic" rows="4" placeholder="Enter your question exactly as it appears in your question bank…"></textarea></div><div class="field"><label>Marks</label><select id="marks"><option value="2">2 marks</option><option value="5">5 marks</option><option value="8">8 marks</option></select></div><button class="primary" id="makeAnswer">Generate answer</button><div id="out"></div>';document.getElementById("makeAnswer").onclick=makeAnswer}
+async function makeAnswer(){const fs=getFiles(),topic=document.getElementById("topic").value.trim();if(!fs.length)return showError("out","Please select your PDF notes.");if(!topic)return showError("out","Enter a question or topic.");const fd=new FormData();fd.append("topic",topic);fd.append("marks",document.getElementById("marks").value);fs.forEach(f=>fd.append("files",f));busy("makeAnswer","Reading notes and preparing answer…");try{const d=await api("/summarize",{method:"POST",body:fd});lastAnswer=d.answer||"";document.getElementById("out").innerHTML='<div class="result"><h3>Generated answer</h3><div class="answer">'+escapeHtml(lastAnswer)+'</div>'+(d.sources?.length?'<div class="source">Sources: '+d.sources.map(s=>escapeHtml(s.file)+' · page '+s.page).join('; ')+'</div>':'')+(d.sources||[]).flatMap(s=>s.diagrams||[]).map(src=>'<img src="'+src+'" alt="Diagram from source PDF" style="max-width:100%;margin-top:14px;border-radius:10px">').join('')+'</div>'}catch(e){showError("out",e.message)}finally{ready("makeAnswer","Generate answer")}}
+function pages(){panel.innerHTML='<h2>Browse your notes</h2><p class="sub">View extracted text and page previews from your uploaded PDFs.</p>'+fileInput()+'<button class="primary" id="loadPages">Load pages</button><div id="out"></div>';document.getElementById("loadPages").onclick=loadPages}
+async function loadPages(){const fs=getFiles();if(!fs.length)return showError("out","Please select PDF notes.");const fd=new FormData();fs.forEach(f=>fd.append("files",f));busy("loadPages","Preparing page previews…");try{const d=await api("/pages",{method:"POST",body:fd});document.getElementById("out").innerHTML=(d.documents||[]).map(doc=>'<h3 style="margin:22px 0 12px">'+escapeHtml(doc.filename)+' · '+doc.page_count+' pages</h3><div class="pagegrid">'+doc.pages.map(p=>'<article class="pagecard"><b>Page '+p.number+'</b><img loading="lazy" src="'+p.preview+'"><pre>'+escapeHtml(p.text||"No selectable text")+'</pre></article>').join('')+'</div>').join('')}catch(e){showError("out",e.message)}finally{ready("loadPages","Load pages")}}
+async function api(path,options){const r=await fetch(API_BASE+path,options);let d;try{d=await r.json()}catch{d={}}if(!r.ok)throw new Error(d.detail||"Something went wrong. Please try again.");return d}
+function busy(id,msg){const b=document.getElementById(id);b.disabled=true;b.innerHTML='<span class="spinner"></span>'+msg}
+function ready(id,msg){const b=document.getElementById(id);if(b){b.disabled=false;b.textContent=msg}}
+function showError(id,msg){const el=document.getElementById(id);if(el)el.innerHTML='<div class="error">'+escapeHtml(msg)+'</div>'}
+document.querySelectorAll(".nav").forEach(b=>b.addEventListener("click",()=>nav(b.dataset.tab)));home();checkApi();
+</script></body></html>
